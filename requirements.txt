@@ -1,0 +1,10 @@
+numpy==1.24.4
+spectral==0.23.1
+scikit-image==0.21.0
+scipy==1.11.4
+cryptography==41.0.7
+matplotlib==3.8.2
+seaborn==0.13.0
+pandas==2.1.4
+tqdm==4.66.1
+opencv-python==4.8.1.78
